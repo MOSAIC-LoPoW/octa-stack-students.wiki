@@ -21,4 +21,3 @@
   - [vscode support](getting-started#vscode-support)
 - [Hardware](Hardware)
   - [pinout](Pinout)
-  - [Schematic](Schematic)

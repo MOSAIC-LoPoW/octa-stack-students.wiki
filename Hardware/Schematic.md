@@ -1,1 +1,0 @@
-Download [octa schematic](uploads/a938b5b7365707320b5f2dfbe1fb7655/OCTA_M_V2.pdf)
