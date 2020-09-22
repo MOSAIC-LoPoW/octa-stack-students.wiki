@@ -9,7 +9,7 @@ It is recommended to look at this section first.
 # Features
 
 The most important features details are described in the Features section.\
-These details range from how [Makefiles](Makefiles) are used, to [versioning](Versioning) and [interrupt management](Interrupt Management).\
+These details range from how [Makefiles](Makefiles) are used, to [versioning](Versioning) and [interrupt management](Interrupt-Management).\
 It's a good idea to read this section before using the stack.
 
 # Getting Started
