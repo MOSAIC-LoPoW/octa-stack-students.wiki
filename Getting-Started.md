@@ -6,7 +6,7 @@ This section will help you get started with compiling and flashing the code to t
 
 #### arm-none-eabi-gcc
 
-The [arm-none-eabi-compiler](https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/gcc-arm-none-eabi-9-2019-q4-major-win32-sha2.exe?revision=ba95cefa-1880-4932-94d4-ebf30ad3f619&hash=18BF26422E332BC082A13285C01973043324C19A) has to be installed. For it to work in every folder, it has to be added to the PATH variable.\
+The [arm-none-eabi-compiler](https://developer.arm.com/-/media/Files/downloads/gnu-rm/9-2019q4/gcc-arm-none-eabi-9-2019-q4-major-win32-sha2.exe?revision=ba95cefa-1880-4932-94d4-ebf30ad3f619&hash=18BF26422E332BC082A13285C01973043324C19A) has to be installed (**version 9-2019-q4-major**). For it to work in every folder, it has to be added to the PATH variable.\
 On linux, an *arm-none-eabi-gcc* package is also available.
 Once installed, the code can be compiled using the [make commands](##Make-Command-Overview).
 
