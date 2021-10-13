@@ -6,7 +6,8 @@ This section will help you get started with compiling and flashing the code to t
 
 #### arm-none-eabi-gcc
 
-The arm-none-eabi-gcc compiler has to be installed ([link](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)).\ 
+The arm-none-eabi-gcc compiler has to be installed ([link](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads)).
+ 
 For it to work in every folder, it has to be added to the PATH variable.\
 On linux, the **arm-none-eabi-gcc** package is recommended.\
 On Arch linux, the package **arm-none-eabi-newlib** is also required.
